@@ -1,0 +1,36 @@
+table{
+    width: 1700px;
+    border: solid black 1px; 
+    margin: auto;
+    border-collapse: collapse; 
+    text-align: center;
+}
+td{
+    border: solid black 1px;
+    padding: 10px; 
+
+}
+.preto{
+   background-color: #001d3d; 
+   color: white;
+}
+.azul{
+    background-color: #023e8a;
+    color: white;
+}
+.vermelho{
+    background-color: #e5383b;
+    color: white;
+}
+.azul2{
+    background-color: #0096c7;
+    color: white;
+}
+.amarelo{
+    background-color: #ffbe0b;
+    color: white;
+}
+.roxo{
+    background-color: #7678ed;
+    color: white;
+}
